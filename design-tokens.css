@@ -1,0 +1,2 @@
+/* Shared website / print palette and typography. */
+:root{--ink:#254940;--paper:#f6f5ea;--line:#b7c5b3;--accent:#dc9c48;--muted:#586e65;--sans:"Noto Sans TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif;--display:Arial,Helvetica,sans-serif;--ease:cubic-bezier(.22,.75,.23,1);--note:#f9f7e9;--note-card:#fffdf5;--note-grid:#b7c8b22a;--hero-field:#e4eadb;--green-field:#dce7df;--blue-field:#e0e9eb;--rose-field:#ecd8d0;--gold-field:#ede4ce;--tip-rule:#729783;--tip-rule-alt:#c99f6c}
